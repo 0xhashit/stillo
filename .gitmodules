@@ -1,0 +1,36 @@
+[submodule "stillo-desktop"]
+	path = stillo-desktop
+	url = https://github.com/0xhashit/stillo-desktop.git
+	branch = main
+[submodule "stillo-linux"]
+	path = stillo-linux
+	url = https://github.com/0xhashit/stillo-linux.git
+	branch = main
+[submodule "stillo-files"]
+	path = stillo-files
+	url = https://github.com/0xhashit/stillo-files.git
+	branch = main
+[submodule "stillo-terminal"]
+	path = stillo-terminal
+	url = https://github.com/0xhashit/stillo-terminal.git
+	branch = main
+[submodule "stillo-mail"]
+	path = stillo-mail
+	url = https://github.com/0xhashit/stillo-mail.git
+	branch = main
+[submodule "stillo-monitor"]
+	path = stillo-monitor
+	url = https://github.com/0xhashit/stillo-monitor.git
+	branch = main
+[submodule "stillo-backup"]
+	path = stillo-backup
+	url = https://github.com/0xhashit/stillo-backup.git
+	branch = main
+[submodule "stillo-drivers"]
+	path = stillo-drivers
+	url = https://github.com/0xhashit/stillo-drivers.git
+	branch = main
+[submodule "stillo-agent"]
+	path = stillo-agent
+	url = https://github.com/0xhashit/stillo-agent.git
+	branch = main
