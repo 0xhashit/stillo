@@ -2,11 +2,11 @@
 
 # Stillo
 
-Every public [Stillo](https://stillo.org/) repository in one clone, and the place for [discussions](https://github.com/0xhashit/stillo/discussions) about Stillo.
+Every public [Stillo](https://stillo.org/) repository in one clone, and the place for [discussions](https://github.com/stillo-org/stillo/discussions) about Stillo.
 
 ## Clone everything
 
-    git clone --recurse-submodules https://github.com/0xhashit/stillo.git
+    git clone --recurse-submodules https://github.com/stillo-org/stillo.git
 
 The repositories are git submodules, so `--recurse-submodules` is what fetches them. After a plain `git clone`, run this inside the folder:
 
@@ -16,15 +16,16 @@ The repositories are git submodules, so `--recurse-submodules` is what fetches t
 
 | Folder | What it is |
 | --- | --- |
-| [stillo-desktop](https://github.com/0xhashit/stillo-desktop) | The desktop: Wayland compositor, shell, Settings, Notes, Calendar and Software Update |
-| [stillo-linux](https://github.com/0xhashit/stillo-linux) | The Stillo Linux installation image and the release workflows |
-| [stillo-files](https://github.com/0xhashit/stillo-files) | File manager |
-| [stillo-terminal](https://github.com/0xhashit/stillo-terminal) | Terminal |
-| [stillo-mail](https://github.com/0xhashit/stillo-mail) | Email client |
-| [stillo-monitor](https://github.com/0xhashit/stillo-monitor) | System Monitor |
-| [stillo-backup](https://github.com/0xhashit/stillo-backup) | File backups and restore points |
-| [stillo-drivers](https://github.com/0xhashit/stillo-drivers) | Hardware detection and drivers |
-| [stillo-agent](https://github.com/0xhashit/stillo-agent) | AI agent overlay |
+| [stillo-desktop](https://github.com/stillo-org/stillo-desktop) | The desktop: Wayland compositor, shell, Settings, Calendar and Software Update |
+| [stillo-linux](https://github.com/stillo-org/stillo-linux) | The Stillo Linux installation image and the release workflows |
+| [stillo-files](https://github.com/stillo-org/stillo-files) | File manager |
+| [stillo-terminal](https://github.com/stillo-org/stillo-terminal) | Terminal |
+| [stillo-notes](https://github.com/stillo-org/stillo-notes) | Markdown notes and checklists |
+| [stillo-mail](https://github.com/stillo-org/stillo-mail) | Email client |
+| [stillo-monitor](https://github.com/stillo-org/stillo-monitor) | System Monitor |
+| [stillo-backup](https://github.com/stillo-org/stillo-backup) | File backups and restore points |
+| [stillo-drivers](https://github.com/stillo-org/stillo-drivers) | Hardware detection and drivers |
+| [stillo-agent](https://github.com/stillo-org/stillo-agent) | AI agent overlay |
 
 To install Stillo instead of reading its source, start at [stillo.org](https://stillo.org/download.html).
 
@@ -42,11 +43,11 @@ A submodule starts out on a fixed commit, not on a branch. Switch to `main` in t
     cd stillo-files
     git switch main
 
-Commits and pull requests go to that repository, not to this one. Each folder's README says how to build it. To build all packages or the installation image, [stillo-linux](https://github.com/0xhashit/stillo-linux#building) puts the sources together in one tree.
+Commits and pull requests go to that repository, not to this one. Each folder's README says how to build it. To build all packages or the installation image, [stillo-linux](https://github.com/stillo-org/stillo-linux#building) puts the sources together in one tree.
 
 ## Questions, ideas and bugs
 
-Ask questions and share ideas in [Discussions](https://github.com/0xhashit/stillo/discussions). Report a bug in the repository of the app it is about, or in [stillo-desktop](https://github.com/0xhashit/stillo-desktop/issues) when you are not sure.
+Ask questions and share ideas in [Discussions](https://github.com/stillo-org/stillo/discussions). Report a bug in the repository of the app it is about, or in [stillo-desktop](https://github.com/stillo-org/stillo-desktop/issues) when you are not sure.
 
 ## License
 
